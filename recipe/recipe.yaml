@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 0.66b2
+  version: 0.66b3
 
 package:
   name: opentelemetry-semantic-conventions
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/o/opentelemetry-semantic-conventions/opentelemetry_semantic_conventions-${{ version }}.tar.gz
-  sha256: 7da5f1a5dc4383eb66711d4d3d3e71824d9403ac1559fea021cc103c1a4c4976
+  sha256: 4577d01d9310ac84eba75eee1a5d8ed8ba98c5381606b5eed8d463a095971fb1
 
 build:
   number: 0
@@ -24,9 +24,8 @@ requirements:
   run:
     - typing_extensions >=4.5.0
     - python >=${{ python_min }}
-    - opentelemetry-api ==1.45.2
+    - opentelemetry-api ==1.45.3
     - typing-extensions >=4.5.0
-    # - typing_extensions >=4.5.0
 
 tests:
   - python:
